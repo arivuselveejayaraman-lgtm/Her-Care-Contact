@@ -1,0 +1,458 @@
+{
+  "metadata": {
+    "title": "Tamil Nadu Women's Health Verified Indicators (NFHS-4, NFHS-5, NFHS-6)",
+    "sources": [
+      {
+        "id": "nfhs-6-tn",
+        "name": "NFHS-6 Key Indicators - Tamil Nadu (2023-24)",
+        "file": "NFHS 6 - Key Indicators - TN.pdf",
+        "publisher": "Ministry of Health and Family Welfare (MoHFW) & IIPS",
+        "publication_year": 2024,
+        "coverage": "State-level (Urban, Rural, Total)",
+        "last_verified": "2026-12-14",
+        "status": "Verified"
+      },
+      {
+        "id": "nfhs-5-tn-districts",
+        "name": "NFHS-5 Compendium of Fact Sheets - Tamil Nadu & 32 Districts (2019-21)",
+        "file": "NFHS 2019-21 - Tamil_Nadu + all districts.pdf",
+        "publisher": "Ministry of Health and Family Welfare (MoHFW) & IIPS",
+        "publication_year": 2021,
+        "coverage": "State-level + 32 NFHS-5 Districts (comparing NFHS-5 vs NFHS-4)",
+        "last_verified": "2026-12-14",
+        "status": "Verified"
+      }
+    ],
+    "total_tn_districts": 38,
+    "nfhs5_disaggregated_districts": 32,
+    "newly_carved_districts_note": "6 districts (Chengalpattu, Kallakurichi, Mayiladuthurai, Ranipet, Tenkasi, Tirupattur) were formed after the NFHS-5 sampling frame and are covered under their parent districts in NFHS-5."
+  },
+  "state_indicators": [
+    {
+      "id": "women_anaemia_all",
+      "category": "Anaemia",
+      "name": "All women age 15-49 years who are anaemic",
+      "unit": "%",
+      "nfhs4_2015_16": 55.0,
+      "nfhs5_2019_21": { "urban": 51.3, "rural": 55.3, "total": 53.4 },
+      "nfhs6_2023_24": null,
+      "source_note": "NFHS-5 State Fact Sheet (Indicator 95); not included in 3-page NFHS-6 TN key indicators sheet."
+    },
+    {
+      "id": "women_anaemia_pregnant",
+      "category": "Anaemia",
+      "name": "Pregnant women age 15-49 years who are anaemic (<11.0 g/dl)",
+      "unit": "%",
+      "nfhs4_2015_16": 44.4,
+      "nfhs5_2019_21": { "urban": 42.6, "rural": 53.1, "total": 48.3 },
+      "nfhs6_2023_24": null,
+      "source_note": "NFHS-5 State Fact Sheet (Indicator 94)"
+    },
+    {
+      "id": "women_anaemia_adolescent",
+      "category": "Anaemia",
+      "name": "All women age 15-19 years who are anaemic",
+      "unit": "%",
+      "nfhs4_2015_16": 54.2,
+      "nfhs5_2019_21": { "urban": 50.6, "rural": 54.9, "total": 52.9 },
+      "nfhs6_2023_24": null,
+      "source_note": "NFHS-5 State Fact Sheet (Indicator 96)"
+    },
+    {
+      "id": "anc_first_trimester",
+      "category": "Maternal Health",
+      "name": "Mothers who had an antenatal check-up in the first trimester",
+      "unit": "%",
+      "nfhs4_2015_16": 64.0,
+      "nfhs5_2019_21": { "urban": 76.7, "rural": 78.0, "total": 77.4 },
+      "nfhs6_2023_24": { "urban": 70.6, "rural": 71.7, "total": 71.2 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 28) & NFHS-5 (Indicator 40)"
+    },
+    {
+      "id": "anc_4_visits",
+      "category": "Maternal Health",
+      "name": "Mothers who had at least 4 antenatal care visits",
+      "unit": "%",
+      "nfhs4_2015_16": 81.1,
+      "nfhs5_2019_21": { "urban": 88.8, "rural": 90.8, "total": 90.6 },
+      "nfhs6_2023_24": { "urban": 86.2, "rural": 88.6, "total": 87.6 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 30) & NFHS-5 (Indicator 41)"
+    },
+    {
+      "id": "ifa_100_days",
+      "category": "Maternal Health",
+      "name": "Mothers who consumed iron folic acid for 100 days or more when pregnant",
+      "unit": "%",
+      "nfhs4_2015_16": 64.0,
+      "nfhs5_2019_21": { "urban": 84.2, "rural": 81.0, "total": 82.5 },
+      "nfhs6_2023_24": { "urban": 82.4, "rural": 82.0, "total": 82.1 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 32)"
+    },
+    {
+      "id": "ifa_180_days",
+      "category": "Maternal Health",
+      "name": "Mothers who consumed iron folic acid for 180 days or more when pregnant",
+      "unit": "%",
+      "nfhs4_2015_16": 40.1,
+      "nfhs5_2019_21": { "urban": 66.4, "rural": 60.3, "total": 63.1 },
+      "nfhs6_2023_24": { "urban": 65.7, "rural": 63.7, "total": 64.5 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 33)"
+    },
+    {
+      "id": "postnatal_care_2days",
+      "category": "Maternal Health",
+      "name": "Mothers who received postnatal care from skilled personnel within 2 days of delivery",
+      "unit": "%",
+      "nfhs4_2015_16": 74.0,
+      "nfhs5_2019_21": { "urban": 92.5, "rural": 93.7, "total": 93.2 },
+      "nfhs6_2023_24": { "urban": 89.8, "rural": 91.0, "total": 90.5 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 41)"
+    },
+    {
+      "id": "institutional_births",
+      "category": "Maternal Health",
+      "name": "Institutional births",
+      "unit": "%",
+      "nfhs4_2015_16": 98.9,
+      "nfhs5_2019_21": { "urban": 99.8, "rural": 99.4, "total": 99.6 },
+      "nfhs6_2023_24": { "urban": 99.8, "rural": 99.6, "total": 99.7 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 35)"
+    },
+    {
+      "id": "institutional_births_public",
+      "category": "Service Utilisation",
+      "name": "Institutional births in public health facility",
+      "unit": "%",
+      "nfhs4_2015_16": 66.7,
+      "nfhs5_2019_21": { "urban": 58.0, "rural": 74.0, "total": 66.9 },
+      "nfhs6_2023_24": { "urban": 54.2, "rural": 70.2, "total": 63.6 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 36)"
+    },
+    {
+      "id": "caesarean_section",
+      "category": "Maternal Health",
+      "name": "Births delivered by caesarean section",
+      "unit": "%",
+      "nfhs4_2015_16": 34.1,
+      "nfhs5_2019_21": { "urban": 47.5, "rural": 42.9, "total": 44.9 },
+      "nfhs6_2023_24": { "urban": 47.8, "rural": 46.3, "total": 46.9 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 38)"
+    },
+    {
+      "id": "cervical_cancer_screening",
+      "category": "Preventive Screening",
+      "name": "Women age 30-49 ever undergone a screening test for cervical cancer",
+      "unit": "%",
+      "nfhs4_2015_16": null,
+      "nfhs5_2019_21": { "urban": 10.0, "rural": 9.6, "total": 9.8 },
+      "nfhs6_2023_24": null,
+      "source_note": "NFHS-5 State Fact Sheet (Indicator 111)"
+    },
+    {
+      "id": "breast_cancer_screening",
+      "category": "Preventive Screening",
+      "name": "Women age 30-49 ever undergone a breast examination for breast cancer",
+      "unit": "%",
+      "nfhs4_2015_16": null,
+      "nfhs5_2019_21": { "urban": 5.9, "rural": 5.3, "total": 5.6 },
+      "nfhs6_2023_24": null,
+      "source_note": "NFHS-5 State Fact Sheet (Indicator 112)"
+    },
+    {
+      "id": "oral_cancer_screening",
+      "category": "Preventive Screening",
+      "name": "Women age 30-49 ever undergone an oral cavity examination for oral cancer",
+      "unit": "%",
+      "nfhs4_2015_16": null,
+      "nfhs5_2019_21": { "urban": 1.3, "rural": 1.1, "total": 1.2 },
+      "nfhs6_2023_24": null,
+      "source_note": "NFHS-5 State Fact Sheet (Indicator 113)"
+    },
+    {
+      "id": "menstrual_hygiene",
+      "category": "Reproductive & Menstrual Health",
+      "name": "Women age 15-24 years using hygienic methods of menstrual protection",
+      "unit": "%",
+      "nfhs4_2015_16": 91.4,
+      "nfhs5_2019_21": { "urban": 98.6, "rural": 98.0, "total": 98.4 },
+      "nfhs6_2023_24": { "urban": 98.2, "rural": 97.4, "total": 97.7 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 94)"
+    },
+    {
+      "id": "family_planning_any",
+      "category": "Reproductive & Menstrual Health",
+      "name": "Currently married women age 15-49 using any family planning method",
+      "unit": "%",
+      "nfhs4_2015_16": 53.2,
+      "nfhs5_2019_21": { "urban": 67.6, "rural": 69.5, "total": 68.6 },
+      "nfhs6_2023_24": { "urban": 67.4, "rural": 69.4, "total": 68.5 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 20)"
+    },
+    {
+      "id": "unmet_need_fp",
+      "category": "Reproductive & Menstrual Health",
+      "name": "Total unmet need for family planning (currently married women age 15-49)",
+      "unit": "%",
+      "nfhs4_2015_16": 10.1,
+      "nfhs5_2019_21": { "urban": 8.1, "rural": 6.9, "total": 7.5 },
+      "nfhs6_2023_24": { "urban": 6.4, "rural": 6.4, "total": 6.4 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 25)"
+    },
+    {
+      "id": "women_bmi_underweight",
+      "category": "Nutrition & NCDs",
+      "name": "Women age 15-49 whose BMI is below normal (<18.5 kg/m2)",
+      "unit": "%",
+      "nfhs4_2015_16": 14.6,
+      "nfhs5_2019_21": { "urban": 9.7, "rural": 15.2, "total": 12.6 },
+      "nfhs6_2023_24": { "urban": 9.7, "rural": 14.0, "total": 12.1 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 74)"
+    },
+    {
+      "id": "women_bmi_overweight",
+      "category": "Nutrition & NCDs",
+      "name": "Women age 15-49 who are overweight or obese (BMI >=25.0 kg/m2)",
+      "unit": "%",
+      "nfhs4_2015_16": 30.9,
+      "nfhs5_2019_21": { "urban": 46.1, "rural": 35.4, "total": 40.5 },
+      "nfhs6_2023_24": { "urban": 49.1, "rural": 40.4, "total": 44.2 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 76)"
+    },
+    {
+      "id": "women_high_blood_sugar",
+      "category": "Nutrition & NCDs",
+      "name": "Women age 15+ with high/very high blood sugar (>140 mg/dl) or on medication",
+      "unit": "%",
+      "nfhs4_2015_16": null,
+      "nfhs5_2019_21": { "urban": 23.8, "rural": 18.0, "total": 20.7 },
+      "nfhs6_2023_24": { "urban": 27.9, "rural": 23.0, "total": 25.2 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 80)"
+    },
+    {
+      "id": "women_hypertension",
+      "category": "Nutrition & NCDs",
+      "name": "Women age 15+ with elevated blood pressure (>=140/90 mmHg) or on medication",
+      "unit": "%",
+      "nfhs4_2015_16": null,
+      "nfhs5_2019_21": { "urban": 26.4, "rural": 23.4, "total": 24.8 },
+      "nfhs6_2023_24": { "urban": 27.1, "rural": 22.0, "total": 24.2 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 86)"
+    },
+    {
+      "id": "health_insurance_household",
+      "category": "Service Utilisation",
+      "name": "Households with any usual member covered under a health insurance/financing scheme",
+      "unit": "%",
+      "nfhs4_2015_16": 64.1,
+      "nfhs5_2019_21": { "urban": 61.1, "rural": 71.4, "total": 66.5 },
+      "nfhs6_2023_24": { "urban": 56.7, "rural": 64.7, "total": 61.1 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 7)"
+    },
+    {
+      "id": "women_10plus_schooling",
+      "category": "Empowerment & Determinants",
+      "name": "Women age 15-49 with 10 or more years of schooling",
+      "unit": "%",
+      "nfhs4_2015_16": 50.9,
+      "nfhs5_2019_21": { "urban": 63.7, "rural": 49.9, "total": 56.6 },
+      "nfhs6_2023_24": { "urban": 70.7, "rural": 59.2, "total": 64.2 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 12)"
+    },
+    {
+      "id": "spousal_violence",
+      "category": "Empowerment & Determinants",
+      "name": "Ever-married women age 18-49 who have ever experienced spousal violence",
+      "unit": "%",
+      "nfhs4_2015_16": 40.7,
+      "nfhs5_2019_21": { "urban": 32.9, "rural": 42.2, "total": 38.1 },
+      "nfhs6_2023_24": { "urban": 23.9, "rural": 32.4, "total": 28.5 },
+      "source_note": "NFHS-6 TN Key Indicators (Indicator 95)"
+    }
+  ],
+  "districts": [
+    {
+      "id": "ariyalur", "name": "Ariyalur", "region": "Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 62.4, "anc4": 91.4, "anc_1st_trimester": 65.0, "ifa_100": 84.7, "institutional_births": 100.0, "csection": 57.3, "postnatal_2days": 95.7, "menstrual_hygiene": 98.0, "cervical_screening": 5.6, "breast_screening": 4.3, "bmi_overweight": 33.3, "bmi_underweight": 15.6, "blood_sugar_high": 22.0, "hypertension": 20.6, "fp_any": 61.4, "married_before_18": 12.4, "health_insurance": 71.1, "women_literate": 74.6 },
+      "nfhs4": { "women_anaemic": 56.9, "anc4": 79.1, "institutional_births": 98.5, "csection": 39.9, "menstrual_hygiene": 86.1 }
+    },
+    {
+      "id": "chennai", "name": "Chennai", "region": "North", "data_available": true,
+      "nfhs5": { "women_anaemic": 50.3, "anc4": 89.9, "anc_1st_trimester": 81.4, "ifa_100": 86.3, "institutional_births": 100.0, "csection": 50.5, "postnatal_2days": 95.0, "menstrual_hygiene": 100.0, "cervical_screening": 8.6, "breast_screening": 6.3, "bmi_overweight": 41.9, "bmi_underweight": 7.4, "blood_sugar_high": 27.2, "hypertension": 28.8, "fp_any": 65.8, "married_before_18": 1.9, "health_insurance": 58.2, "women_literate": 94.8 },
+      "nfhs4": { "women_anaemic": 53.9, "anc4": 78.3, "institutional_births": 100.0, "csection": 28.8, "menstrual_hygiene": 97.3 }
+    },
+    {
+      "id": "coimbatore", "name": "Coimbatore", "region": "West", "data_available": true,
+      "nfhs5": { "women_anaemic": 48.9, "anc4": 90.0, "anc_1st_trimester": 72.6, "ifa_100": 91.5, "institutional_births": 100.0, "csection": 50.9, "postnatal_2days": 95.4, "menstrual_hygiene": 99.7, "cervical_screening": 13.3, "breast_screening": 8.4, "bmi_overweight": 50.0, "bmi_underweight": 10.1, "blood_sugar_high": 19.1, "hypertension": 29.2, "fp_any": 66.5, "married_before_18": 19.8, "health_insurance": 61.0, "women_literate": 89.3 },
+      "nfhs4": { "women_anaemic": 54.3, "anc4": 88.5, "institutional_births": 99.6, "csection": 41.4, "menstrual_hygiene": 96.3 }
+    },
+    {
+      "id": "cuddalore", "name": "Cuddalore", "region": "Central-East", "data_available": true,
+      "nfhs5": { "women_anaemic": 58.6, "anc4": 82.2, "anc_1st_trimester": 75.5, "ifa_100": 68.5, "institutional_births": 99.2, "csection": 51.4, "postnatal_2days": 87.7, "menstrual_hygiene": 99.1, "cervical_screening": 7.1, "breast_screening": 4.6, "bmi_overweight": 35.1, "bmi_underweight": 14.8, "blood_sugar_high": 20.5, "hypertension": 20.1, "fp_any": 65.3, "married_before_18": 12.6, "health_insurance": 64.4, "women_literate": 78.3 },
+      "nfhs4": { "women_anaemic": 59.8, "anc4": 85.5, "institutional_births": 98.0, "csection": 40.2, "menstrual_hygiene": 91.6 }
+    },
+    {
+      "id": "dharmapuri", "name": "Dharmapuri", "region": "North-West", "data_available": true,
+      "nfhs5": { "women_anaemic": 42.5, "anc4": 94.5, "anc_1st_trimester": 78.4, "ifa_100": 92.7, "institutional_births": 99.6, "csection": 29.1, "postnatal_2days": 98.0, "menstrual_hygiene": 97.5, "cervical_screening": 1.8, "breast_screening": 1.2, "bmi_overweight": 33.4, "bmi_underweight": 12.9, "blood_sugar_high": 15.4, "hypertension": 25.8, "fp_any": 70.0, "married_before_18": 16.7, "health_insurance": 75.5, "women_literate": 79.0 },
+      "nfhs4": { "women_anaemic": 59.1, "anc4": 86.3, "institutional_births": 98.6, "csection": 27.3, "menstrual_hygiene": 92.0 }
+    },
+    {
+      "id": "dindigul", "name": "Dindigul", "region": "South-Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 42.6, "anc4": 96.2, "anc_1st_trimester": 71.9, "ifa_100": 85.7, "institutional_births": 97.0, "csection": 33.3, "postnatal_2days": 95.3, "menstrual_hygiene": 98.9, "cervical_screening": 5.8, "breast_screening": 2.1, "bmi_overweight": 38.5, "bmi_underweight": 12.9, "blood_sugar_high": 22.1, "hypertension": 25.7, "fp_any": 74.2, "married_before_18": 20.5, "health_insurance": 71.9, "women_literate": 78.2 },
+      "nfhs4": { "women_anaemic": 51.0, "anc4": 88.8, "institutional_births": 99.3, "csection": 30.4, "menstrual_hygiene": 91.5 }
+    },
+    {
+      "id": "erode", "name": "Erode", "region": "West", "data_available": true,
+      "nfhs5": { "women_anaemic": 55.4, "anc4": 93.9, "anc_1st_trimester": 87.8, "ifa_100": 82.2, "institutional_births": 100.0, "csection": 48.5, "postnatal_2days": 96.5, "menstrual_hygiene": 98.7, "cervical_screening": 15.1, "breast_screening": 8.7, "bmi_overweight": 37.1, "bmi_underweight": 11.4, "blood_sugar_high": 16.6, "hypertension": 29.5, "fp_any": 70.6, "married_before_18": 13.7, "health_insurance": 77.7, "women_literate": 82.4 },
+      "nfhs4": { "women_anaemic": 47.6, "anc4": 77.2, "institutional_births": 100.0, "csection": 31.2, "menstrual_hygiene": 94.1 }
+    },
+    {
+      "id": "kancheepuram", "name": "Kancheepuram", "region": "North", "data_available": true,
+      "nfhs5": { "women_anaemic": 57.0, "anc4": 76.1, "anc_1st_trimester": 62.6, "ifa_100": 73.5, "institutional_births": 100.0, "csection": 40.2, "postnatal_2days": 87.3, "menstrual_hygiene": 97.8, "cervical_screening": 6.8, "breast_screening": 6.8, "bmi_overweight": 46.4, "bmi_underweight": 12.6, "blood_sugar_high": 22.9, "hypertension": 24.3, "fp_any": 69.3, "married_before_18": 10.0, "health_insurance": 59.7, "women_literate": 82.6 },
+      "nfhs4": { "women_anaemic": 53.4, "anc4": 73.6, "institutional_births": 100.0, "csection": 35.5, "menstrual_hygiene": 93.0 }
+    },
+    {
+      "id": "kanniyakumari", "name": "Kanniyakumari", "region": "South", "data_available": true,
+      "nfhs5": { "women_anaemic": 45.6, "anc4": 84.2, "anc_1st_trimester": 65.6, "ifa_100": 90.3, "institutional_births": 100.0, "csection": 68.3, "postnatal_2days": 86.0, "menstrual_hygiene": 98.6, "cervical_screening": 13.1, "breast_screening": 3.9, "bmi_overweight": 53.0, "bmi_underweight": 5.9, "blood_sugar_high": 29.0, "hypertension": 24.4, "fp_any": 70.3, "married_before_18": 4.3, "health_insurance": 64.1, "women_literate": 97.7 },
+      "nfhs4": { "women_anaemic": 44.6, "anc4": 81.5, "institutional_births": 99.3, "csection": 51.3, "menstrual_hygiene": 92.8 }
+    },
+    {
+      "id": "karur", "name": "Karur", "region": "Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 65.0, "anc4": 95.7, "anc_1st_trimester": 83.3, "ifa_100": 68.7, "institutional_births": 100.0, "csection": 47.8, "postnatal_2days": 96.4, "menstrual_hygiene": 97.9, "cervical_screening": 12.1, "breast_screening": 5.8, "bmi_overweight": 34.7, "bmi_underweight": 17.9, "blood_sugar_high": 23.4, "hypertension": 24.1, "fp_any": 65.8, "married_before_18": 13.3, "health_insurance": 74.6, "women_literate": 78.2 },
+      "nfhs4": { "women_anaemic": 56.0, "anc4": 82.9, "institutional_births": 100.0, "csection": 40.1, "menstrual_hygiene": 95.4 }
+    },
+    {
+      "id": "krishnagiri", "name": "Krishnagiri", "region": "North-West", "data_available": true,
+      "nfhs5": { "women_anaemic": 44.0, "anc4": 93.1, "anc_1st_trimester": 84.5, "ifa_100": 93.7, "institutional_births": 99.6, "csection": 31.9, "postnatal_2days": 95.5, "menstrual_hygiene": 98.1, "cervical_screening": 0.9, "breast_screening": 0.4, "bmi_overweight": 34.5, "bmi_underweight": 11.7, "blood_sugar_high": 14.0, "hypertension": 23.5, "fp_any": 70.0, "married_before_18": 20.3, "health_insurance": 73.6, "women_literate": 78.6 },
+      "nfhs4": { "women_anaemic": 47.4, "anc4": 86.3, "institutional_births": 95.1, "csection": 24.0, "menstrual_hygiene": 95.3 }
+    },
+    {
+      "id": "madurai", "name": "Madurai", "region": "South-Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 48.0, "anc4": 89.5, "anc_1st_trimester": 70.0, "ifa_100": 71.0, "institutional_births": 100.0, "csection": 43.8, "postnatal_2days": 91.4, "menstrual_hygiene": 98.2, "cervical_screening": 12.1, "breast_screening": 2.4, "bmi_overweight": 40.8, "bmi_underweight": 12.2, "blood_sugar_high": 21.2, "hypertension": 25.6, "fp_any": 69.7, "married_before_18": 11.5, "health_insurance": 66.3, "women_literate": 83.9 },
+      "nfhs4": { "women_anaemic": 52.5, "anc4": 69.5, "institutional_births": 98.3, "csection": 37.0, "menstrual_hygiene": 88.6 }
+    },
+    {
+      "id": "nagapattinam", "name": "Nagapattinam", "region": "Cauvery Delta", "data_available": true,
+      "nfhs5": { "women_anaemic": 62.6, "anc4": 93.1, "anc_1st_trimester": 89.4, "ifa_100": 85.6, "institutional_births": 99.7, "csection": 49.4, "postnatal_2days": 91.9, "menstrual_hygiene": 96.2, "cervical_screening": 15.7, "breast_screening": 11.0, "bmi_overweight": 31.9, "bmi_underweight": 19.4, "blood_sugar_high": 19.4, "hypertension": 24.5, "fp_any": 65.9, "married_before_18": 6.3, "health_insurance": 70.9, "women_literate": 87.8 },
+      "nfhs4": { "women_anaemic": 51.6, "anc4": 68.3, "institutional_births": 100.0, "csection": 39.8, "menstrual_hygiene": 86.0 }
+    },
+    {
+      "id": "namakkal", "name": "Namakkal", "region": "West", "data_available": true,
+      "nfhs5": { "women_anaemic": 51.9, "anc4": 97.8, "anc_1st_trimester": 76.2, "ifa_100": 87.5, "institutional_births": 100.0, "csection": 53.7, "postnatal_2days": 94.8, "menstrual_hygiene": 97.8, "cervical_screening": 1.7, "breast_screening": 1.0, "bmi_overweight": 43.2, "bmi_underweight": 9.4, "blood_sugar_high": 19.7, "hypertension": 25.6, "fp_any": 65.2, "married_before_18": 14.2, "health_insurance": 68.8, "women_literate": 87.7 },
+      "nfhs4": { "women_anaemic": 49.1, "anc4": 81.6, "institutional_births": 100.0, "csection": 32.6, "menstrual_hygiene": 91.3 }
+    },
+    {
+      "id": "perambalur", "name": "Perambalur", "region": "Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 66.1, "anc4": 92.2, "anc_1st_trimester": 85.8, "ifa_100": 78.7, "institutional_births": 100.0, "csection": 50.3, "postnatal_2days": 90.1, "menstrual_hygiene": 97.8, "cervical_screening": 17.2, "breast_screening": 10.3, "bmi_overweight": 32.9, "bmi_underweight": 18.0, "blood_sugar_high": 21.0, "hypertension": 19.8, "fp_any": 63.1, "married_before_18": 21.4, "health_insurance": 75.5, "women_literate": 81.1 },
+      "nfhs4": { "women_anaemic": 59.3, "anc4": 77.7, "institutional_births": 100.0, "csection": 44.9, "menstrual_hygiene": 91.1 }
+    },
+    {
+      "id": "pudukkottai", "name": "Pudukkottai", "region": "Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 62.5, "anc4": 91.6, "anc_1st_trimester": 77.9, "ifa_100": 73.7, "institutional_births": 100.0, "csection": 41.2, "postnatal_2days": 95.4, "menstrual_hygiene": 95.1, "cervical_screening": 13.4, "breast_screening": 7.6, "bmi_overweight": 32.0, "bmi_underweight": 20.3, "blood_sugar_high": 18.5, "hypertension": 23.0, "fp_any": 68.0, "married_before_18": 11.6, "health_insurance": 72.9, "women_literate": 81.1 },
+      "nfhs4": { "women_anaemic": 54.7, "anc4": 76.9, "institutional_births": 99.7, "csection": 39.9, "menstrual_hygiene": 88.3 }
+    },
+    {
+      "id": "ramanathapuram", "name": "Ramanathapuram", "region": "South-East", "data_available": true,
+      "nfhs5": { "women_anaemic": 53.6, "anc4": 88.2, "anc_1st_trimester": 82.9, "ifa_100": 77.1, "institutional_births": 99.6, "csection": 47.5, "postnatal_2days": 94.9, "menstrual_hygiene": 98.3, "cervical_screening": 12.8, "breast_screening": 5.3, "bmi_overweight": 34.1, "bmi_underweight": 15.7, "blood_sugar_high": 17.2, "hypertension": 23.3, "fp_any": 72.2, "married_before_18": 14.7, "health_insurance": 69.7, "women_literate": 84.1 },
+      "nfhs4": { "women_anaemic": 50.3, "anc4": 65.9, "institutional_births": 98.8, "csection": 40.9, "menstrual_hygiene": 85.5 }
+    },
+    {
+      "id": "salem", "name": "Salem", "region": "West", "data_available": true,
+      "nfhs5": { "women_anaemic": 46.3, "anc4": 85.0, "anc_1st_trimester": 74.7, "ifa_100": 82.2, "institutional_births": 100.0, "csection": 43.0, "postnatal_2days": 92.9, "menstrual_hygiene": 98.6, "cervical_screening": 15.6, "breast_screening": 14.6, "bmi_overweight": 40.3, "bmi_underweight": 10.1, "blood_sugar_high": 18.0, "hypertension": 26.6, "fp_any": 69.0, "married_before_18": 23.7, "health_insurance": 67.5, "women_literate": 81.6 },
+      "nfhs4": { "women_anaemic": 55.2, "anc4": 78.7, "institutional_births": 97.5, "csection": 30.5, "menstrual_hygiene": 93.8 }
+    },
+    {
+      "id": "sivaganga", "name": "Sivaganga", "region": "South-Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 51.5, "anc4": 90.9, "anc_1st_trimester": 72.6, "ifa_100": 81.1, "institutional_births": 100.0, "csection": 43.2, "postnatal_2days": 89.1, "menstrual_hygiene": 99.9, "cervical_screening": 3.4, "breast_screening": 1.5, "bmi_overweight": 33.4, "bmi_underweight": 12.7, "blood_sugar_high": 22.7, "hypertension": 22.0, "fp_any": 67.3, "married_before_18": 4.5, "health_insurance": 67.7, "women_literate": 85.3 },
+      "nfhs4": { "women_anaemic": 54.0, "anc4": 86.0, "institutional_births": 99.3, "csection": 42.7, "menstrual_hygiene": 90.9 }
+    },
+    {
+      "id": "thanjavur", "name": "Thanjavur", "region": "Cauvery Delta", "data_available": true,
+      "nfhs5": { "women_anaemic": 59.0, "anc4": 93.7, "anc_1st_trimester": 86.1, "ifa_100": 79.3, "institutional_births": 100.0, "csection": 51.4, "postnatal_2days": 93.8, "menstrual_hygiene": 98.2, "cervical_screening": 9.0, "breast_screening": 4.5, "bmi_overweight": 42.8, "bmi_underweight": 12.7, "blood_sugar_high": 23.3, "hypertension": 28.8, "fp_any": 64.8, "married_before_18": 4.1, "health_insurance": 70.6, "women_literate": 83.8 },
+      "nfhs4": { "women_anaemic": 58.2, "anc4": 90.2, "institutional_births": 98.4, "csection": 43.0, "menstrual_hygiene": 88.5 }
+    },
+    {
+      "id": "the_nilgiris", "name": "The Nilgiris", "region": "West", "data_available": true,
+      "nfhs5": { "women_anaemic": 44.2, "anc4": 92.5, "anc_1st_trimester": 80.0, "ifa_100": 93.8, "institutional_births": 100.0, "csection": 42.3, "postnatal_2days": 91.5, "menstrual_hygiene": 96.7, "cervical_screening": 23.2, "breast_screening": 12.3, "bmi_overweight": 39.5, "bmi_underweight": 10.8, "blood_sugar_high": 13.6, "hypertension": 34.2, "fp_any": 77.9, "married_before_18": 11.1, "health_insurance": 74.5, "women_literate": 89.1 },
+      "nfhs4": { "women_anaemic": 50.7, "anc4": 88.8, "institutional_births": 99.8, "csection": 26.3, "menstrual_hygiene": 90.9 }
+    },
+    {
+      "id": "theni", "name": "Theni", "region": "South-West", "data_available": true,
+      "nfhs5": { "women_anaemic": 41.2, "anc4": 98.7, "anc_1st_trimester": 88.8, "ifa_100": 85.6, "institutional_births": 100.0, "csection": 43.7, "postnatal_2days": 97.1, "menstrual_hygiene": 99.7, "cervical_screening": 9.1, "breast_screening": 4.9, "bmi_overweight": 45.2, "bmi_underweight": 10.3, "blood_sugar_high": 22.9, "hypertension": 28.7, "fp_any": 70.6, "married_before_18": 16.0, "health_insurance": 67.4, "women_literate": 85.7 },
+      "nfhs4": { "women_anaemic": 49.9, "anc4": 75.9, "institutional_births": 96.6, "csection": 34.8, "menstrual_hygiene": 81.2 }
+    },
+    {
+      "id": "thiruvallur", "name": "Thiruvallur", "region": "North", "data_available": true,
+      "nfhs5": { "women_anaemic": 56.8, "anc4": 85.4, "anc_1st_trimester": 77.6, "ifa_100": 75.0, "institutional_births": 100.0, "csection": 46.4, "postnatal_2days": 90.3, "menstrual_hygiene": 98.8, "cervical_screening": 10.8, "breast_screening": 7.9, "bmi_overweight": 48.6, "bmi_underweight": 10.5, "blood_sugar_high": 22.5, "hypertension": 26.4, "fp_any": 67.9, "married_before_18": 13.4, "health_insurance": 57.4, "women_literate": 83.6 },
+      "nfhs4": { "women_anaemic": 55.1, "anc4": 91.6, "institutional_births": 99.5, "csection": 37.1, "menstrual_hygiene": 88.4 }
+    },
+    {
+      "id": "thiruvarur", "name": "Thiruvarur", "region": "Cauvery Delta", "data_available": true,
+      "nfhs5": { "women_anaemic": 58.2, "anc4": 92.3, "anc_1st_trimester": 80.5, "ifa_100": 86.3, "institutional_births": 100.0, "csection": 60.6, "postnatal_2days": 89.5, "menstrual_hygiene": 98.4, "cervical_screening": 17.7, "breast_screening": 10.4, "bmi_overweight": 37.2, "bmi_underweight": 15.4, "blood_sugar_high": 26.5, "hypertension": 23.8, "fp_any": 70.2, "married_before_18": 9.1, "health_insurance": 75.2, "women_literate": 89.3 },
+      "nfhs4": { "women_anaemic": 58.5, "anc4": 83.4, "institutional_births": 99.6, "csection": 42.0, "menstrual_hygiene": 87.9 }
+    },
+    {
+      "id": "thoothukkudi", "name": "Thoothukkudi", "region": "South", "data_available": true,
+      "nfhs5": { "women_anaemic": 55.9, "anc4": 80.7, "anc_1st_trimester": 59.2, "ifa_100": 86.1, "institutional_births": 100.0, "csection": 52.0, "postnatal_2days": 94.8, "menstrual_hygiene": 99.4, "cervical_screening": 3.9, "breast_screening": 1.7, "bmi_overweight": 43.4, "bmi_underweight": 11.9, "blood_sugar_high": 22.0, "hypertension": 24.5, "fp_any": 67.6, "married_before_18": 8.9, "health_insurance": 57.8, "women_literate": 88.5 },
+      "nfhs4": { "women_anaemic": 59.0, "anc4": 64.8, "institutional_births": 99.1, "csection": 37.1, "menstrual_hygiene": 87.1 }
+    },
+    {
+      "id": "tiruchirappalli", "name": "Tiruchirappalli", "region": "Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 62.4, "anc4": 90.5, "anc_1st_trimester": 86.1, "ifa_100": 86.1, "institutional_births": 98.6, "csection": 41.0, "postnatal_2days": 97.6, "menstrual_hygiene": 96.5, "cervical_screening": 11.2, "breast_screening": 5.4, "bmi_overweight": 33.5, "bmi_underweight": 16.7, "blood_sugar_high": 22.7, "hypertension": 21.4, "fp_any": 68.1, "married_before_18": 13.5, "health_insurance": 67.8, "women_literate": 83.6 },
+      "nfhs4": { "women_anaemic": 65.7, "anc4": 85.8, "institutional_births": 98.3, "csection": 37.3, "menstrual_hygiene": 94.2 }
+    },
+    {
+      "id": "tirunelveli", "name": "Tirunelveli", "region": "South", "data_available": true,
+      "nfhs5": { "women_anaemic": 51.0, "anc4": 85.0, "anc_1st_trimester": 84.5, "ifa_100": 87.4, "institutional_births": 100.0, "csection": 60.2, "postnatal_2days": 92.9, "menstrual_hygiene": 97.2, "cervical_screening": 18.9, "breast_screening": 5.5, "bmi_overweight": 40.2, "bmi_underweight": 13.5, "blood_sugar_high": 21.0, "hypertension": 22.1, "fp_any": 69.8, "married_before_18": 10.7, "health_insurance": 61.3, "women_literate": 85.6 },
+      "nfhs4": { "women_anaemic": 59.5, "anc4": 71.0, "institutional_births": 98.6, "csection": 37.5, "menstrual_hygiene": 89.8 }
+    },
+    {
+      "id": "tiruppur", "name": "Tiruppur", "region": "West", "data_available": true,
+      "nfhs5": { "women_anaemic": 55.2, "anc4": 93.5, "anc_1st_trimester": 68.6, "ifa_100": 95.0, "institutional_births": 100.0, "csection": 46.4, "postnatal_2days": 98.4, "menstrual_hygiene": 98.5, "cervical_screening": 6.1, "breast_screening": 3.7, "bmi_overweight": 45.0, "bmi_underweight": 9.9, "blood_sugar_high": 18.3, "hypertension": 26.8, "fp_any": 69.3, "married_before_18": 10.5, "health_insurance": 59.9, "women_literate": 87.1 },
+      "nfhs4": { "women_anaemic": 58.6, "anc4": 89.5, "institutional_births": 100.0, "csection": 35.0, "menstrual_hygiene": 94.5 }
+    },
+    {
+      "id": "tiruvannamalai", "name": "Tiruvannamalai", "region": "North", "data_available": true,
+      "nfhs5": { "women_anaemic": 56.6, "anc4": 97.7, "anc_1st_trimester": 81.2, "ifa_100": 84.5, "institutional_births": 99.1, "csection": 27.7, "postnatal_2days": 98.1, "menstrual_hygiene": 98.7, "cervical_screening": 8.0, "breast_screening": 4.3, "bmi_overweight": 37.8, "bmi_underweight": 12.6, "blood_sugar_high": 18.8, "hypertension": 19.2, "fp_any": 71.9, "married_before_18": 11.6, "health_insurance": 69.6, "women_literate": 79.8 },
+      "nfhs4": { "women_anaemic": 59.0, "anc4": 83.5, "institutional_births": 96.1, "csection": 18.7, "menstrual_hygiene": 88.0 }
+    },
+    {
+      "id": "vellore", "name": "Vellore", "region": "North", "data_available": true,
+      "nfhs5": { "women_anaemic": 50.6, "anc4": 95.4, "anc_1st_trimester": 84.4, "ifa_100": 94.2, "institutional_births": 99.5, "csection": 42.4, "postnatal_2days": 98.6, "menstrual_hygiene": 98.5, "cervical_screening": 1.8, "breast_screening": 0.5, "bmi_overweight": 45.4, "bmi_underweight": 11.4, "blood_sugar_high": 20.4, "hypertension": 25.9, "fp_any": 65.2, "married_before_18": 14.9, "health_insurance": 71.4, "women_literate": 81.6 },
+      "nfhs4": { "women_anaemic": 55.5, "anc4": 92.5, "institutional_births": 100.0, "csection": 25.7, "menstrual_hygiene": 94.9 }
+    },
+    {
+      "id": "viluppuram", "name": "Viluppuram", "region": "North-Central", "data_available": true,
+      "nfhs5": { "women_anaemic": 62.5, "anc4": 94.9, "anc_1st_trimester": 80.1, "ifa_100": 72.7, "institutional_births": 99.1, "csection": 28.0, "postnatal_2days": 88.1, "menstrual_hygiene": 98.3, "cervical_screening": 14.7, "breast_screening": 8.8, "bmi_overweight": 37.0, "bmi_underweight": 17.2, "blood_sugar_high": 17.7, "hypertension": 19.0, "fp_any": 71.6, "married_before_18": 19.0, "health_insurance": 77.6, "women_literate": 75.4 },
+      "nfhs4": { "women_anaemic": 62.9, "anc4": 79.5, "institutional_births": 99.2, "csection": 13.3, "menstrual_hygiene": 87.8 }
+    },
+    {
+      "id": "virudhunagar", "name": "Virudhunagar", "region": "South", "data_available": true,
+      "nfhs5": { "women_anaemic": 56.9, "anc4": 83.4, "anc_1st_trimester": 65.0, "ifa_100": 69.5, "institutional_births": 97.8, "csection": 50.0, "postnatal_2days": 80.2, "menstrual_hygiene": 97.3, "cervical_screening": 2.2, "breast_screening": 1.8, "bmi_overweight": 37.4, "bmi_underweight": 14.1, "blood_sugar_high": 19.2, "hypertension": 20.2, "fp_any": 68.1, "married_before_18": 15.5, "health_insurance": 51.3, "women_literate": 84.1 },
+      "nfhs4": { "women_anaemic": 55.9, "anc4": 65.9, "institutional_births": 96.0, "csection": 43.2, "menstrual_hygiene": 79.8 }
+    },
+    {
+      "id": "chengalpattu", "name": "Chengalpattu", "region": "North", "data_available": false,
+      "parent_district": "Kancheepuram", "note": "Awaiting disaggregated NFHS-6 district data; covered under Kancheepuram in NFHS-5."
+    },
+    {
+      "id": "kallakurichi", "name": "Kallakurichi", "region": "North-Central", "data_available": false,
+      "parent_district": "Viluppuram", "note": "Awaiting disaggregated NFHS-6 district data; covered under Viluppuram in NFHS-5."
+    },
+    {
+      "id": "mayiladuthurai", "name": "Mayiladuthurai", "region": "Cauvery Delta", "data_available": false,
+      "parent_district": "Nagapattinam", "note": "Awaiting disaggregated NFHS-6 district data; covered under Nagapattinam in NFHS-5."
+    },
+    {
+      "id": "ranipet", "name": "Ranipet", "region": "North", "data_available": false,
+      "parent_district": "Vellore", "note": "Awaiting disaggregated NFHS-6 district data; covered under Vellore in NFHS-5."
+    },
+    {
+      "id": "tenkasi", "name": "Tenkasi", "region": "South", "data_available": false,
+      "parent_district": "Tirunelveli", "note": "Awaiting disaggregated NFHS-6 district data; covered under Tirunelveli in NFHS-5."
+    },
+    {
+      "id": "tirupattur", "name": "Tirupattur", "region": "North", "data_available": false,
+      "parent_district": "Vellore", "note": "Awaiting disaggregated NFHS-6 district data; covered under Vellore in NFHS-5."
+    }
+  ]
+}
